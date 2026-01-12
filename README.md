@@ -9,7 +9,6 @@ TutorGo es una plataforma web diseñada para conectar estudiantes con tutores es
 | Código      | Apellidos            | Nombres                  |
 |-------------|----------------------|--------------------------|
 | u202312801  | Alvarado Osorio      | Cesar Joaquin            |
-| u201916650  | Arquinigo Jacinto    | Ibrahim Imanol Jordi     |
 | u202124676  | Sanchez Alva         | Ian Joaquin              |
 | u202216661  | Medina Agnini        | Bruno Alessandro         |
 | u202218075  | Velasquez Borasino   | Christian Aaron          |
