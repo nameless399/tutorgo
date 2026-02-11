@@ -44,7 +44,7 @@
     "@radix-ui/react-tooltip": "1.1.6",
     "@react-oauth/google": "^0.12.2",
     "autoprefixer": "^10.4.20",
-    "axios": "^1.10.0",
+    "axios": "^1.13.5",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "cmdk": "1.0.4",
